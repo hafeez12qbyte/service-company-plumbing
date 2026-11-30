@@ -1,0 +1,26 @@
+# Service Company Plumbing
+
+> Fort Worth family owned and operated full-service plumbing company with over 20 years of experience — quality solutions at honest prices, with old fashioned customer service.
+
+## Contact
+- Phone: (817) 239-6693
+- Email: office@servicecompanyplumbing.com
+- Address: 410 Missouri Avenue, Fort Worth, TX 76104
+- Hours: Monday-Friday, 8 AM - 5 PM
+
+## About
+- Family owned and operated in Fort Worth, TX
+- Over 20 years of experience
+- Full-service: repair, service and new construction, residential and commercial
+- Quotes from a licensed plumber
+
+## Services
+- Repair & Service: drain cleaning, faucet and tub repair, appliance change out, gas installation and repair, water heater repair and exchange, slab leaks, drain locating
+- New Construction: ground up, rough in, trim out — residential and commercial
+- Maintenance programs available
+
+## Website pages
+- Home: overview, service menu, guarantees, FAQ
+- Services: repair & service, water heaters & gas, new construction details
+- About: company story, values, at-a-glance facts
+- Contact: callback form, phone, email, address, hours
